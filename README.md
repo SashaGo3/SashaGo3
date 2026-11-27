@@ -73,14 +73,24 @@ Practise pronunciation with your course's recordings: repeat after the teacher, 
 </td>
 <td width="33%" valign="top">
 
-### 🎨 Vivaldi UI mods
-Arc-style look for Vivaldi: custom CSS + JS, one-script setup.
-
-_Coming soon_
+### [🎨 Arcify Vivaldi](https://github.com/SashaGo3/vivaldi-arcify-it-finally)
+Make Vivaldi look and work like **Arc** on macOS: floating page, pinned grid, a theme per workspace, 14 themes, one-command install.
 
 `CSS` `JavaScript`
 
 </td>
+</tr>
+<tr>
+<td valign="top">
+
+### [🌬️ DIY air purifier](https://github.com/SashaGo3/diy-air-purifier)
+Quiet bedroom purifier: HEPA filter, 140 mm PC fan and 3D-printed parts, no soldering. [Assembly guide](https://sashago3.github.io/diy-air-purifier/) with an interactive 3D model in **EN / UA / PL**.
+
+`OpenSCAD` `3D printing` `Three.js`
+
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
