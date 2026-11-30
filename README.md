@@ -89,7 +89,14 @@ Quiet bedroom purifier: HEPA filter, 140 mm PC fan and 3D-printed parts, no sold
 `OpenSCAD` `3D printing` `Three.js`
 
 </td>
-<td></td>
+<td valign="top">
+
+### [🐱 Undupped](https://sashago3.github.io/undupped-site/)
+Sweet swipe-to-sort photo cleaner for **iPhone & iPad**: right keeps, left marks, up for later, month by month. Favorites stay safe and nothing is deleted until you confirm. The [website](https://sashago3.github.io/undupped-site/) has a deck of my five cats to swipe.
+
+`Swift` `SwiftUI` `PhotoKit` `CloudKit`
+
+</td>
 <td></td>
 </tr>
 </table>
